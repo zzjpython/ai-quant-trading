@@ -1,0 +1,220 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+coverage/
+.nyc_output
+
+# Production
+build/
+dist/
+out/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ML models
+ml/models/*.pth
+ml/models/*.pt
+ml/models/*.h5
+ml/models/*.joblib
+
+# iOS
+apps/ios/Pods/
+apps/ios/*.xcworkspace/xcuserdata/
+apps/ios/*.xcuserdatad/
+apps/ios/DerivedData/
+
+# Android
+apps/android/.gradle/
+apps/android/local.properties
+apps/android/*.iml
+apps/android/app/build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# Secrets
+secrets/
+*.key
+*.p12
+*.cer
+
+# Temporary files
+tmp/
+temp/
+
+# Logs
+logs/
+*.log
+
+# Coverage directory used by tools like istanbul
+coverage
+*.lcov
+
+# Tauri
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/Cargo.lock
+
+# Next.js
+.next/
+
+# Nuxt.js
+.nuxt/
+
+# Gatsby
+.cache/
+public
+
+# Vue
+dist/
+
+# Svelte
+.svelte-kit/
+
+# Rollup
+rollup.config.js
+
+# Parcel
+.parcel-cache/
+
+# Storybook
+storybook-static/
+
+# Documentation
+docs/.vitepress/dist
+
+# Backup files
+*.bak
+*.backup
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# JetBrains IDE
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcuserdata/
+xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
+!*.xcworkspace/xcuserdata/
+
+# Python virtual environment
+venv/
+env/
+ENV/
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Redis
+dump.rdb
+
+# PostgreSQL
+postgres-data/
+
+# Kafka
+kafka-data/
+
+# MinIO
+minio-data/
+
+# Elasticsearch
+elasticsearch-data/
+
+# Prometheus
+prometheus-data/
+
+# Grafana
+grafana-data/

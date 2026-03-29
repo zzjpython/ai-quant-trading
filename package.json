@@ -1,0 +1,52 @@
+{
+  "name": "ai-quant-trading",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "setup": "npm install && npm run setup:all",
+    "setup:all": "npm run setup:backend && npm run setup:frontend && npm run setup:ml",
+    "setup:backend": "cd services/api-gateway && npm install",
+    "setup:frontend": "cd apps/web && npm install",
+    "setup:ml": "cd ml && pip install -r requirements.txt",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd services/api-gateway && npm run dev",
+    "dev:frontend": "cd apps/web && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd services/api-gateway && npm run build",
+    "build:frontend": "cd apps/web && npm run build",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "jest",
+    "test:e2e": "playwright test",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "format": "prettier --write .",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "ios:build": "cd apps/ios && xcodebuild -workspace AiQuantTrading.xcworkspace -scheme AiQuantTrading -configuration Release",
+    "desktop:build": "cd apps/desktop && npm run tauri build"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "concurrently": "^8.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-react": "^7.0.0",
+    "eslint-plugin-react-hooks": "^4.0.0",
+    "husky": "^8.0.0",
+    "jest": "^29.0.0",
+    "lint-staged": "^14.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "packageManager": "npm@9.0.0"
+}
